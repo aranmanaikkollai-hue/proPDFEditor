@@ -1,6 +1,7 @@
 Expected files for the :pdfedit module, its tests, the Convert screen and the verification tools (bytes, path). A size of 0 means the file lost its content; a missing line means the file did not arrive.
    1004  .github/workflows/feasibility-analyzer.yml
    9451  app/src/androidTest/java/com/propdfeditor/pdfedit/ConvertRunnerInstrumentedTest.kt
+  15428  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfCompareInstrumentedTest.kt
   20214  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfConversionInstrumentedTest.kt
   23328  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfCreationInstrumentedTest.kt
   17775  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfEditEngineInstrumentedTest.kt
@@ -11,6 +12,12 @@ Expected files for the :pdfedit module, its tests, the Convert screen and the ve
  414568  pdfedit/src/main/assets/fonts/LiberationSans-Bold.ttf
    5025  pdfedit/src/main/assets/fonts/LiberationSans-OFL-1.1.txt
  410820  pdfedit/src/main/assets/fonts/LiberationSans-Regular.ttf
+   3330  pdfedit/src/main/java/com/propdf/pdfedit/compare/CompareModels.kt
+   3216  pdfedit/src/main/java/com/propdf/pdfedit/compare/CompareReport.kt
+   4323  pdfedit/src/main/java/com/propdf/pdfedit/compare/PageAligner.kt
+  12929  pdfedit/src/main/java/com/propdf/pdfedit/compare/PdfComparer.kt
+   5236  pdfedit/src/main/java/com/propdf/pdfedit/compare/TextDiff.kt
+   5332  pdfedit/src/main/java/com/propdf/pdfedit/compare/VisualDiff.kt
    4367  pdfedit/src/main/java/com/propdf/pdfedit/content/ContentModel.kt
    1330  pdfedit/src/main/java/com/propdf/pdfedit/content/TextSanitizer.kt
    1191  pdfedit/src/main/java/com/propdf/pdfedit/convert/ConvertJob.kt
@@ -41,20 +48,26 @@ Expected files for the :pdfedit module, its tests, the Convert screen and the ve
    3755  pdfedit/src/main/java/com/propdf/pdfedit/geometry/PageGeometry.kt
    1284  pdfedit/src/main/java/com/propdf/pdfedit/ops/EditLog.kt
    2451  pdfedit/src/main/java/com/propdf/pdfedit/ops/EditOperation.kt
+   3307  pdfedit/src/test/java/com/propdf/pdfedit/CompareReportTest.kt
    5976  pdfedit/src/test/java/com/propdf/pdfedit/ContentRewriterTest.kt
    2036  pdfedit/src/test/java/com/propdf/pdfedit/EditLogTest.kt
    3349  pdfedit/src/test/java/com/propdf/pdfedit/ExifOrientationTest.kt
    3451  pdfedit/src/test/java/com/propdf/pdfedit/ImagePagePlannerTest.kt
    2387  pdfedit/src/test/java/com/propdf/pdfedit/Matrix2DTest.kt
    2463  pdfedit/src/test/java/com/propdf/pdfedit/OutputNamingTest.kt
+   3501  pdfedit/src/test/java/com/propdf/pdfedit/PageAlignerTest.kt
    5256  pdfedit/src/test/java/com/propdf/pdfedit/PageGeometryTest.kt
    1834  pdfedit/src/test/java/com/propdf/pdfedit/PageRangesTest.kt
    2411  pdfedit/src/test/java/com/propdf/pdfedit/RenderSizingTest.kt
    1653  pdfedit/src/test/java/com/propdf/pdfedit/TextDecoderTest.kt
+   5090  pdfedit/src/test/java/com/propdf/pdfedit/TextDiffTest.kt
    2960  pdfedit/src/test/java/com/propdf/pdfedit/TextLayoutTest.kt
    1693  pdfedit/src/test/java/com/propdf/pdfedit/TextSanitizerTest.kt
    1487  pdfedit/src/test/java/com/propdf/pdfedit/UniqueNameTest.kt
+   4152  pdfedit/src/test/java/com/propdf/pdfedit/VisualDiffTest.kt
+   7567  tools/conversion/test_verify_compare.py
   21955  tools/conversion/test_verify_conversion.py
+   7907  tools/conversion/verify_compare.py
   22953  tools/conversion/verify_conversion.py
    8846  tools/feasibility/analyze_text_editability.py
     874  tools/feasibility/corpus/README.md
