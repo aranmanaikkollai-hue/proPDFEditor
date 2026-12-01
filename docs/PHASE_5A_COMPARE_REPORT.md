@@ -1,6 +1,6 @@
 # PHASE 5a - COMPARE PDFs (engine and independent verification)
 
-**BUILD NOT RUN - needs CI** for all Kotlin in this phase. The Python verifier and its self-test were run here.
+**CI status: compiled, 136 JVM tests and 315 of 316 device tests passed; two findings fixed below (not yet re-run).** The Python verifier and its self-test were run here.
 There is no screen yet (Phase 5b). The Tools hub still shows "Compare" as coming soon. The licence and notices step comes after 5b and needs your decision first.
 
 ## Audit
@@ -24,6 +24,13 @@ Compare did not exist anywhere in the repo (no engine, no screen, only the "comi
 * Very different texts (more than 2000 word edits on one page) are reported as one replacement ("truncated").
 * No OCR: scanned pages are compared by picture only.
 * PdfRenderer and Poppler render slightly differently, so the verifier checks agreement (same pages changed, boxes overlap at least 30%), not exact percentages.
+
+## CI result for 5a (commit 2b9b0d7... run after the first push) and the two fixes
+* Compiled. JVM tests: pdfedit 136 (104 + 32 new), app 147, core 25, viewer 37 - 0 failures. Device: app 316 (14 new), 1 failure (below), core 62, viewer 22.
+* Poppler/difflib comparison of the 6 exported pairs: 5 passed (identical, added word, removed page, inserted page, rewritten page: pairing, word totals, change boxes and identical flags all agreed). One reported a difference.
+* **Finding 1 (app, fixed):** in the changed-page-size pair `pdftotext` saw 18 words removed (the smaller page cuts them off) while the app saw 0, because PDFBox extracts text outside the CropBox. The comparer now ignores text positions outside the visible page (`VisibleTextStripper`), like a viewer and Poppler; a device assertion checks that cut-off words count as removed.
+* **Finding 2 (test, fixed):** `theDifferencePictureShowsRedAndGreenInk` assumed Letter size; the corpus page is A4 (595 x 842).
+* Not yet re-run in CI: both fixes. Release lint for this commit was not part of the upload I read.
 
 ## Matrix
 | Known Working | Known Failing | Untested |
