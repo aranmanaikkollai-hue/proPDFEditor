@@ -1,12 +1,15 @@
 Expected files for the :pdfedit module, its tests, the Convert screen and the verification tools (bytes, path). A size of 0 means the file lost its content; a missing line means the file did not arrive.
-   1004  .github/workflows/feasibility-analyzer.yml
+   1144  .github/workflows/feasibility-analyzer.yml
    9451  app/src/androidTest/java/com/propdfeditor/pdfedit/ConvertRunnerInstrumentedTest.kt
   15428  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfCompareInstrumentedTest.kt
   20214  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfConversionInstrumentedTest.kt
   23328  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfCreationInstrumentedTest.kt
   17775  app/src/androidTest/java/com/propdfeditor/pdfedit/PdfEditEngineInstrumentedTest.kt
+  21345  app/src/main/java/com/propdfeditor/ui/compare/CompareScreen.kt
+   7533  app/src/main/java/com/propdfeditor/ui/compare/CompareViewModel.kt
   19948  app/src/main/java/com/propdfeditor/ui/convert/ConvertScreen.kt
    9877  app/src/main/java/com/propdfeditor/ui/convert/ConvertViewModel.kt
+   4500  app/src/main/res/values/strings_compare.xml
    5200  app/src/main/res/values/strings_convert.xml
     767  pdfedit/build.gradle
  414568  pdfedit/src/main/assets/fonts/LiberationSans-Bold.ttf
@@ -71,3 +74,4 @@ Expected files for the :pdfedit module, its tests, the Convert screen and the ve
   22953  tools/conversion/verify_conversion.py
    8846  tools/feasibility/analyze_text_editability.py
     874  tools/feasibility/corpus/README.md
+   9291  tools/validation/validate_signing_spike.py
