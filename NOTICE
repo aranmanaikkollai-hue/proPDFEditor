@@ -1,0 +1,10 @@
+proPDFEditor
+Copyright 2026 Aranmanai
+
+This product is licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+This product includes or depends on third-party software. Each component stays under its own
+licence and is not relicensed by this project. The list of resolved dependencies and the licence
+each one declares in its published metadata is produced by the release audit workflow
+(.github/workflows/release-audit.yml) as DEPENDENCY_LICENSES.csv. The status of that review is in
+docs/DEPENDENCY_LICENSE_REVIEW.md.
