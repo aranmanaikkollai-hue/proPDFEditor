@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="compare_title">Compare PDFs</string>
+    <string name="compare_back">Back</string>
+    <string name="compare_intro">Choose two PDFs. You will see which words and which parts of the pages changed.</string>
+
+    <string name="compare_choose_a">Choose the first PDF (A)</string>
+    <string name="compare_choose_b">Choose the second PDF (B)</string>
+    <string name="compare_change_a">Change the first PDF (A)</string>
+    <string name="compare_change_b">Change the second PDF (B)</string>
+    <string name="compare_not_chosen">Nothing chosen yet</string>
+    <string name="compare_name_a">A: %1$s</string>
+    <string name="compare_name_b">B: %1$s</string>
+
+    <string name="compare_options">What to compare</string>
+    <string name="compare_option_words">Words</string>
+    <string name="compare_option_pictures">Page pictures</string>
+
+    <string name="compare_start">Compare</string>
+    <string name="compare_cancel">Cancel</string>
+    <string name="compare_working">Comparing...</string>
+    <string name="compare_progress">%1$d of %2$d</string>
+
+    <string name="compare_result_title">Result</string>
+    <string name="compare_identical">The documents are identical.</string>
+    <string name="compare_summary_pages">%1$d identical pages, %2$d changed, %3$d only in A, %4$d only in B</string>
+    <string name="compare_summary_words">%1$d words added, %2$d words removed</string>
+    <string name="compare_share">Share report</string>
+    <string name="compare_share_title">Share the comparison report</string>
+    <string name="compare_share_failed">The report could not be shared.</string>
+
+    <string name="compare_row_identical">Page %1$d of A = page %2$d of B: identical</string>
+    <string name="compare_row_changed">Page %1$d of A, page %2$d of B</string>
+    <string name="compare_row_only_a">Page %1$d of A is not in B (removed)</string>
+    <string name="compare_row_only_b">Page %1$d of B is not in A (added)</string>
+    <string name="compare_row_words">+%1$d words, -%2$d words</string>
+    <string name="compare_row_pixels">%1$s%% of the page differs</string>
+    <string name="compare_row_size">The page size differs</string>
+    <string name="compare_row_show">Show the differences</string>
+
+    <string name="compare_diff_title">Page %1$d of A against page %2$d of B</string>
+    <string name="compare_diff_legend">Red: only in A (removed). Green: only in B (added). Pinch to zoom.</string>
+    <string name="compare_diff_loading">Preparing the picture...</string>
+    <string name="compare_diff_failed">The picture could not be made.</string>
+    <string name="compare_diff_image_desc">Differences between the two pages: red where only A has ink, green where only B has ink</string>
+    <string name="compare_diff_close">Close</string>
+
+    <string name="compare_password_title">Password needed</string>
+    <string name="compare_password_for_a">The first PDF (A) is password protected.</string>
+    <string name="compare_password_for_b">The second PDF (B) is password protected.</string>
+    <string name="compare_password_wrong">That password is not correct.</string>
+    <string name="compare_password_label">Password</string>
+    <string name="compare_password_ok">Continue</string>
+    <string name="compare_password_cancel">Cancel</string>
+
+    <string name="compare_error_unreadable">A file could not be read. It may be damaged or not a PDF.</string>
+    <string name="compare_error_unreadable_a">The first PDF (A) could not be read. It may be damaged or not a PDF.</string>
+    <string name="compare_error_unreadable_b">The second PDF (B) could not be read. It may be damaged or not a PDF.</string>
+    <string name="compare_error_memory">There is not enough memory to compare these files.</string>
+    <string name="compare_error_other">The comparison could not be completed.</string>
+    <string name="compare_error_dismiss">OK</string>
+
+    <string name="compare_warning_not_permitted_a">The first PDF (A) does not allow its text to be extracted, so words were not compared.</string>
+    <string name="compare_warning_not_permitted_b">The second PDF (B) does not allow its text to be extracted, so words were not compared.</string>
+    <string name="compare_warning_no_text">Neither PDF has a text layer (for example scans), so only the page pictures were compared.</string>
+    <string name="compare_warning_page_count">The documents have different numbers of pages.</string>
+</resources>
