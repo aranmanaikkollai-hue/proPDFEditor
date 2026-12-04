@@ -13,8 +13,13 @@ Expected files for the :pdfedit module, its tests, the Convert screen and the ve
    7533  app/src/main/java/com/propdfeditor/ui/compare/CompareViewModel.kt
   19948  app/src/main/java/com/propdfeditor/ui/convert/ConvertScreen.kt
    9877  app/src/main/java/com/propdfeditor/ui/convert/ConvertViewModel.kt
+   4370  app/src/main/java/com/propdfeditor/ui/edit/EditGeometry.kt
+  18755  app/src/main/java/com/propdfeditor/ui/edit/EditScreen.kt
+  21089  app/src/main/java/com/propdfeditor/ui/edit/EditViewModel.kt
    4500  app/src/main/res/values/strings_compare.xml
    5200  app/src/main/res/values/strings_convert.xml
+   4925  app/src/main/res/values/strings_edit.xml
+   5383  app/src/test/java/com/propdfeditor/ui/edit/EditGeometryTest.kt
    2135  docs/DEPENDENCY_LICENSE_REVIEW.md
     767  pdfedit/build.gradle
  414568  pdfedit/src/main/assets/fonts/LiberationSans-Bold.ttf
