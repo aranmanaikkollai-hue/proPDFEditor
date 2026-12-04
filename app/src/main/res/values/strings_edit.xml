@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editpdf_title">Edit PDF</string>
+    <string name="editpdf_back">Back</string>
+    <string name="editpdf_intro">Add text or pictures to a page, and move, resize or delete the pictures that are already in the PDF. Your original file is never changed: the result is saved as a new file.</string>
+    <string name="editpdf_choose">Choose a PDF</string>
+    <string name="editpdf_loading">Opening the PDF\u2026</string>
+    <string name="editpdf_working">Working\u2026</string>
+
+    <string name="editpdf_undo">Undo</string>
+    <string name="editpdf_redo">Redo</string>
+    <string name="editpdf_save">Save as a new file</string>
+    <string name="editpdf_page_of">Page %1$d of %2$d</string>
+    <string name="editpdf_prev_page">Previous page</string>
+    <string name="editpdf_next_page">Next page</string>
+
+    <string name="editpdf_add_text">Add text</string>
+    <string name="editpdf_add_image">Add picture</string>
+    <string name="editpdf_move">Move</string>
+    <string name="editpdf_bigger">Bigger</string>
+    <string name="editpdf_smaller">Smaller</string>
+    <string name="editpdf_delete">Delete</string>
+
+    <string name="editpdf_hint_idle">Tap a picture that is already on the page to select it. Use Add text or Add picture to put something new on the page.</string>
+    <string name="editpdf_hint_text">Tap the page where the text should start.</string>
+    <string name="editpdf_hint_image">Tap the page where the picture should go.</string>
+    <string name="editpdf_hint_move">Tap the page where the selected picture should go.</string>
+    <string name="editpdf_hint_selected">A picture is selected. You can move it, make it bigger or smaller, or delete it.</string>
+    <string name="editpdf_cancel_mode">Cancel</string>
+    <string name="editpdf_preview_desc">Page preview. Tap it to place or select something.</string>
+    <string name="editpdf_no_selectable">This page has no pictures that can be moved or deleted.</string>
+    <string name="editpdf_uneditable">%1$d picture(s) on this page cannot be moved or deleted (they are built into the page in a way this editor cannot change).</string>
+
+    <string name="editpdf_text_title">Add text</string>
+    <string name="editpdf_text_label">Text</string>
+    <string name="editpdf_text_size_label">Size (4 to 200 points)</string>
+    <string name="editpdf_text_bold">Bold</string>
+    <string name="editpdf_color_black">Black</string>
+    <string name="editpdf_color_red">Red</string>
+    <string name="editpdf_color_blue">Blue</string>
+    <string name="editpdf_color_green">Green</string>
+    <string name="editpdf_text_ok">Place</string>
+    <string name="editpdf_text_cancel">Cancel</string>
+
+    <string name="editpdf_signed_warning">This PDF is digitally signed. Saving an edited copy makes the signature invalid.</string>
+    <string name="editpdf_certified_warning">This PDF is a certified document. PDF viewers may show that it was changed.</string>
+
+    <string name="editpdf_saved">Saved as %1$s</string>
+    <string name="editpdf_saved_generic">Saved.</string>
+    <string name="editpdf_dismiss">OK</string>
+
+    <string name="editpdf_discard_title">Leave without saving?</string>
+    <string name="editpdf_discard_message">Your edits have not been saved and will be lost.</string>
+    <string name="editpdf_discard_leave">Leave</string>
+    <string name="editpdf_discard_stay">Keep editing</string>
+
+    <string name="editpdf_error_encrypted">This PDF is protected with a password. Remove the protection first, then edit it.</string>
+    <string name="editpdf_error_unreadable">This file could not be opened as a PDF.</string>
+    <string name="editpdf_error_memory">There is not enough memory for this action. Try a smaller file or picture.</string>
+    <string name="editpdf_error_image_unreadable">This picture could not be read.</string>
+    <string name="editpdf_error_image_large">This picture is too large (the limit is 25 MB).</string>
+    <string name="editpdf_error_preview">That change could not be applied, so it was taken back.</string>
+    <string name="editpdf_error_save">The file could not be saved. Nothing was changed in your original.</string>
+
+    <string name="editpdf_warning_characters">Some characters are not in the font and were replaced or left out.</string>
+    <string name="editpdf_warning_stale_image">A picture edit pointed at a picture that is not in the file and was skipped.</string>
+    <string name="editpdf_warning_not_transformable">A picture could not be moved because of how it is placed in the PDF.</string>
+    <string name="editpdf_warning_empty_bounds">An edit with an empty area was skipped.</string>
+    <string name="editpdf_warning_image_unreadable">A picture could not be read and was skipped.</string>
+    <string name="editpdf_warning_font">A font could not be loaded; the built-in font was used.</string>
+</resources>
